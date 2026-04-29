@@ -1,5 +1,7 @@
 import express from "express";
-import Url from "../models/url.js";
+// On case-sensitive filesystems (Linux) the filename must match exactly.
+// The model file is `models/Url.js` so import with matching case.
+import Url from "../models/Url.js";
 import { nanoid } from "nanoid";
 
 const router = express.Router();
