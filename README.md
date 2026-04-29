@@ -9,6 +9,7 @@ A sleek, high-performance MERN stack application designed to transform long, cum
 * Modern UI: A responsive, mobile-first dark-mode interface built with Tailwind CSS.
 
   🛠️ Technical Implementation
+  
 Frontend
   * React.js: Used for a dynamic, single-page application (SPA) experience.
   * Tailwind CSS: Focused on clean typography and intuitive interaction states.
